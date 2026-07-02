@@ -1,0 +1,28 @@
+catalogMode: strict
+packages:
+  - apps/*
+  - packages/*
+allowBuilds:
+  "@tailwindcss/oxide": true
+  workerd: true
+  sharp: true
+  esbuild: true
+catalog:
+  "@sveltejs/adapter-cloudflare": next
+  "@sveltejs/kit": next
+  "@sveltejs/vite-plugin-svelte": ^7.1.2
+  "@tailwindcss/vite": ^4.3.2
+  "@types/node": ^26.1.0
+  auth: ^1.6.23
+  better-auth: ^1.6.23
+  drizzle-kit: rc
+  drizzle-orm: rc
+  rolldown: ^1.1.4
+  svelte: ^5.56.1
+  svelte-check: ^4.6.0
+  tailwindcss: ^4.3.2
+  typescript: ^6.0.3
+  vite: ^8.1.3
+  wrangler: ^4.106.0
+minimumReleaseAgeExclude:
+  - vite@8.1.3
